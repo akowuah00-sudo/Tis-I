@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif-cormorant: "Cormorant Garamond", serif;
+  --font-serif-cinzel: "Cinzel Decorative", serif;
+  --font-sans-montserrat: "Montserrat", sans-serif;
+  --font-sans-inter: "Inter", sans-serif;
+  --color-rose-gold-50: #fdfaf9;
+  --color-rose-gold-100: #fbf0ee;
+  --color-rose-gold-200: #f5ddd8;
+  --color-rose-gold-300: #eac1b8;
+  --color-rose-gold-400: #dca093;
+  --color-rose-gold-500: #c46d5c;
+  --color-rose-gold-600: #ab5747;
+  --color-rose-gold-700: #8c4234;
+  --color-rose-gold-800: #71362b;
+  --color-rose-gold-900: #592d24;
+}
+
+/* Custom scrollbar and animations */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(15, 23, 42, 0.3);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(196, 109, 92, 0.4);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(196, 109, 92, 0.6);
+}
+
+@keyframes float-petal {
+  0% {
+    transform: translateY(-10%) rotate(0deg) translateX(0);
+    opacity: 0;
+  }
+  10% {
+    opacity: 0.8;
+  }
+  90% {
+    opacity: 0.8;
+  }
+  100% {
+    transform: translateY(110vh) rotate(360deg) translateX(80px);
+    opacity: 0;
+  }
+}
+
+.animate-petal {
+  animation: float-petal linear infinite;
+}
+
+/* Hide standard HTML audio element visually but keep active or styled */
+.audio-player-custom::-webkit-media-controls-panel {
+  background-color: #1e293b;
+}
+

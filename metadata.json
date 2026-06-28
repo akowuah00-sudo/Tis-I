@@ -1,0 +1,6 @@
+{
+  "name": "Tis I",
+  "description": "An incredibly stable, highly personalized, and interactive digital companion designed for Eyram, agricultural engineer, queen, and cherished friend.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
